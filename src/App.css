@@ -1,0 +1,80 @@
+.contenedor {
+  width: 60%;
+  margin: 30px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+h1,
+h2 {
+  color: #1f3c88;
+}
+
+h1 {
+  text-align: center;
+}
+
+body {
+  background-color: #f0f2f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.formulario,
+.lista {
+  margin-top: 20px;
+}
+
+.card-usuario {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+  border-left: #1f3c88 solid 5px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.deleteButton {
+  background-color: #e74c3c;
+}
+
+.deleteButton:hover {
+  background-color: #962d22;
+}
+
+.cancelButton {
+  background-color: #7f8c8d;
+}
+
+.cancelButton:hover {
+  background-color: #5f6b6d;
+}
+
+
+input {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+button {
+  background-color: #1f3c88;
+  color: white;
+  border: none;
+  margin-left: 10px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+}
+
+button:hover {
+  background-color: #16306b;
+}
